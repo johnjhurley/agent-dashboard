@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:29:24",
+  "updated": "2026-11-28T23:29:40",
   "projects": [
     {
       "name": "Scout Website",
@@ -14,8 +14,8 @@
         {
           "id": 2,
           "description": "In events.html, find the entry dated \"Thu, 26 Nov\" with the title \"Ballincollig Leaders Meeting\". Change only the date text to \"Thu, 3 Dec\". Do not change the title, description or anything else on the page.",
-          "status": "in_progress",
-          "result": "",
+          "status": "done",
+          "result": "The \"Ballincollig Leaders Meeting\" entry isn't in events.html. The page builds its events from `assets/js/events.js`, so I edited the entry there. I changed its `date` and `endDate` from 2026-11-26 to 2026-12-03, which the page shows as \"Thu, 3 Dec\". I changed `endDate` too so the event doesn't end ",
           "error": ""
         }
       ]
