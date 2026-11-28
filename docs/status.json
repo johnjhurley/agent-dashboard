@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:25:07",
+  "updated": "2026-11-28T23:29:24",
   "projects": [
     {
       "name": "Scout Website",
@@ -13,9 +13,9 @@
         },
         {
           "id": 2,
-          "description": "On events.html, change the leaders meeting date from 26 November to 3 December. Keep the existing date format and wording, and change nothing else on the page.",
-          "status": "done",
-          "result": "No changes made. Agent said: I didn't change anything. `events.html` has no leaders meeting and no 26 November date. The only dates on the page are the Scouting Open Night on 17 November 2026. The 2026/27 Calendar section only links out to `calendar.html`.\n\nThe leaders meeting may be in `calendar.ht",
+          "description": "In events.html, find the entry dated \"Thu, 26 Nov\" with the title \"Ballincollig Leaders Meeting\". Change only the date text to \"Thu, 3 Dec\". Do not change the title, description or anything else on the page.",
+          "status": "in_progress",
+          "result": "",
           "error": ""
         }
       ]
