@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:40:17",
+  "updated": "2026-12-05T01:40:35",
   "projects": [
     {
       "name": "Scout Website",
@@ -21,8 +21,8 @@
         {
           "id": 3,
           "description": "In assets/js/events.js, delete the whole event object titled \"Ballincollig Leaders Meeting\" with date \"2026-12-03\", including its braces and trailing comma. Keep the file valid JavaScript. Do not change any other event or any other file.",
-          "status": "in_progress",
-          "result": "",
+          "status": "done",
+          "result": "I deleted the \"Ballincollig Leaders Meeting\" event object (2026-12-03), braces and trailing comma included, from `assets/js/events.js`. I didn't run the file, but the neighbouring events each still end in their own `},`, so it should still be valid JavaScript. PR: https://github.com/johnjhurley/ball",
           "error": ""
         }
       ]
